@@ -1,0 +1,22 @@
+09:37:38 **** Incremental Build of configuration Debug for project Lab1_Q3 ****
+make -j4 all 
+arm-none-eabi-gcc -o "Lab1_Q3.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\destiny\Microprocessor_Lab\lab1\lab1_Q3\stm\Lab1_Q3\STM32F103C6UX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Lab1_Q3.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Lab1_Q3.elf
+ 
+arm-none-eabi-size   Lab1_Q3.elf 
+arm-none-eabi-objdump -h -S  Lab1_Q3.elf  > "Lab1_Q3.list"
+arm-none-eabi-objcopy  -O ihex  Lab1_Q3.elf  "Lab1_Q3.hex"
+   text	   data	    bss	    dec	    hex	filename
+   4820	     20	   1572	   6412	   190c	Lab1_Q3.elf
+arm-none-eabi-objcopy  -O binary  Lab1_Q3.elf  "Lab1_Q3.bin"
+Finished building: default.size.stdout
+ 
+Finished building: Lab1_Q3.hex
+Finished building: Lab1_Q3.bin
+Finished building: Lab1_Q3.list
+ 
+ 
+ 
+
+09:37:39 Build Finished. 0 errors, 0 warnings. (took 813ms)
+
