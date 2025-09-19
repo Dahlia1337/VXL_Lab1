@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;Lab1_Q5/Lab1_Q4.ioc&apos; to &apos;Lab1_Q5.ioc&apos;" description="Rename resource &apos;Lab1_Q4.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="Lab1_Q4.ioc" name="Lab1_Q5.ioc" stamp="1756691094070" updateReferences="true"/>
+</session>
